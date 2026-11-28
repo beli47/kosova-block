@@ -1,0 +1,63 @@
+{
+  "jetzt": [
+    {
+      "id": "a1",
+      "titel": "Spielbare erste Version: Steine ziehen, Reihen löschen, Punkte",
+      "notiz": "Block-Puzzle wie im Video, 8x8-Feld, drei Steine zur Auswahl.",
+      "pruefen": "Zieh einen Stein aufs Feld und lege ihn ab. Fülle eine ganze Reihe: Sie verschwindet und du bekommst Punkte.",
+      "status": "testen"
+    },
+    {
+      "id": "a2",
+      "titel": "Kosovo-Reise: 7 Städte, Hintergründe, Stern-Steine",
+      "notiz": "Mit steigenden Punkten reist man von Prishtina bis Brezovica. Stern-Steine füllen die Flagge.",
+      "pruefen": "Spiel, bis oben 'Willkommen in Prizren' erscheint und der Hintergrund wechselt.",
+      "status": "testen"
+    },
+    {
+      "id": "a3",
+      "titel": "Sucht-Gefühl: Serien, Funken, Töne, Rettung",
+      "notiz": "Serien-Multiplikator, Konfetti, Wackeln, Töne, Zweite Chance, Rekord, Tagesserie.",
+      "pruefen": "Lösch zwei Reihen auf einmal: Es wackelt, funkelt und klingt. Schaffst du direkt danach noch eine, steht 'Serie x2' da.",
+      "status": "testen"
+    },
+    {
+      "id": "a6",
+      "titel": "Große Schrift für den Vater",
+      "notiz": "Alle Texte, Zahlen und Knöpfe deutlich größer, mehr Kontrast.",
+      "pruefen": "Gib das Handy deinem Vater: Kann er alle Zahlen und Knöpfe ohne Brille lesen?",
+      "status": "testen"
+    },
+    {
+      "id": "a7",
+      "titel": "Unendlich viele Level",
+      "notiz": "Jedes Level wird aus seiner Nummer berechnet: Linien, Punkte oder Sterne als Ziel, Boss alle 10 Level.",
+      "pruefen": "Tippe im Menü auf LEVEL 1, schaffe das Ziel und drück auf 'Weiter zu Level 2'.",
+      "status": "testen"
+    },
+    {
+      "id": "a8",
+      "titel": "Mehr Wumms: Effekte, Zeitlupe, Musik",
+      "notiz": "Einfrieren, Heranzoomen, Funkenregen, Druckwellen, Buchstaben-Wellen, Feuer-Rahmen bei Serien, kräftigere Töne, Hintergrundmusik.",
+      "pruefen": "Lösch zwei Reihen auf einmal: Das Bild friert kurz ein, zoomt heran, Funken fliegen und es kracht. Mach gleich danach noch eine Linie: Der Rahmen fängt an zu brennen.",
+      "status": "testen"
+    }
+  ],
+  "naechstes": [
+    {
+      "id": "a5",
+      "titel": "Tages-Aufgabe und Sammel-Stempel pro Stadt",
+      "notiz": "Jeden Tag eine neue Aufgabe, damit man wiederkommt.",
+      "pruefen": "Im Menü steht eine Tages-Aufgabe, die jeden Tag anders ist.",
+      "status": "offen"
+    },
+    {
+      "id": "a4",
+      "titel": "Echte Musik und Töne in der Sound-Werkstatt",
+      "notiz": "Aktuell kommt alles aus dem Spiel selbst.",
+      "pruefen": "Du kannst im Cockpit Töne vergleichen und umschalten.",
+      "status": "offen"
+    }
+  ],
+  "spaeter": []
+}

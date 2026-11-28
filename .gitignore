@@ -1,0 +1,16 @@
+# Engine-Zwischendateien (werden bei Bedarf ergänzt)
+spiel/.godot/
+spiel/Library/
+spiel/Temp/
+spiel/Obj/
+spiel/Logs/
+spiel/UserSettings/
+spiel/Build/
+spiel/Builds/
+*.tmp
+builds/
+ereignisse/
+prototypen/*/studio-kit-konfig.js
+eingang/autotest.json
+Thumbs.db
+.DS_Store

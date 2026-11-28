@@ -1,0 +1,17 @@
+{
+  "name": "Kosova Blocks",
+  "slug": "kosova-blocks",
+  "pitch": "Ein süchtig machendes Block-Puzzle für das Handy: Zieh bunte Steine aufs Feld, lösch Reihen und reise dabei durch Kosovo – von Prishtina über Prizren bis in die Berge von Rugova.",
+  "gefuehl": "Ein Wow nach jeder Serie: Es kracht, funkelt und klingt gut – und man will sofort noch eine Runde, um die nächste Stadt zu erreichen.",
+  "phase": "idee",
+  "genre": "Puzzle",
+  "dimension": "2D",
+  "plattformen": ["Handy (Browser)", "PC (Browser)"],
+  "engine": "web",
+  "engineBegruendung": "Ein Browser-Spiel läuft sofort auf dem iPhone, ohne Installation, und Claude kann es komplett allein bauen, prüfen und ansehen. Für ein Block-Puzzle braucht man keine große Engine.",
+  "kostenErlaubt": false,
+  "tester": [{ "name": "beli", "kontakt": "" }],
+  "farben": { "primaer": "#244aa5", "akzent": "#e8c05a" },
+  "erstellt": "2026-11-28T15:35:17.000Z",
+  "zuletzt": "2026-11-28T15:35:17.000Z"
+}
